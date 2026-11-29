@@ -1,36 +1,36 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "baselineLabel": "Jan 20, 2025 (Inauguration Day)",
   "grades": [
     {
       "key": "regular",
       "label": "Regular",
-      "price": 3.5305,
-      "change": -0.0171,
+      "price": 3.5174,
+      "change": -0.0131,
       "color": "#ffb020",
       "yearAgo": 3.113
     },
     {
       "key": "midgrade",
       "label": "Mid-Grade",
-      "price": 4.0316,
-      "change": -0.0323,
+      "price": 4.0237,
+      "change": -0.0079,
       "color": "#ff8a4c",
       "yearAgo": 3.543
     },
     {
       "key": "premium",
       "label": "Premium",
-      "price": 4.4289,
-      "change": -0.0294,
+      "price": 4.4189,
+      "change": -0.01,
       "color": "#ff5c8a",
       "yearAgo": 3.897
     },
     {
       "key": "diesel",
       "label": "Diesel",
-      "price": 5.6664,
-      "change": -0.0384,
+      "price": 5.6571,
+      "change": -0.0093,
       "color": "#4fb8ff",
       "yearAgo": 3.551
     }
