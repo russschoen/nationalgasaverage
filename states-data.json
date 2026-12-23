@@ -1,409 +1,409 @@
 {
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "source": "AAA state gas price averages (regular unleaded)",
-  "nationalAvg": 3.3325,
+  "nationalAvg": 3.3405,
   "totalStates": 50,
   "failedStates": [],
   "states": [
     {
       "code": "AL",
       "name": "Alabama",
-      "price": 3.0257,
-      "vsNational": -0.3068,
-      "vsNationalPct": -9.2,
-      "rank": 14
+      "price": 3.0387,
+      "vsNational": -0.3018,
+      "vsNationalPct": -9,
+      "rank": 13
     },
     {
       "code": "AK",
       "name": "Alaska",
-      "price": 3.8691,
-      "vsNational": 0.5366,
-      "vsNationalPct": 16.1,
+      "price": 3.8675,
+      "vsNational": 0.527,
+      "vsNationalPct": 15.8,
       "rank": 46
     },
     {
       "code": "AZ",
       "name": "Arizona",
-      "price": 3.5196,
-      "vsNational": 0.1871,
-      "vsNationalPct": 5.6,
-      "rank": 40
+      "price": 3.522,
+      "vsNational": 0.1815,
+      "vsNationalPct": 5.4,
+      "rank": 39
     },
     {
       "code": "AR",
       "name": "Arkansas",
-      "price": 2.924,
-      "vsNational": -0.4085,
-      "vsNationalPct": -12.3,
+      "price": 2.916,
+      "vsNational": -0.4245,
+      "vsNationalPct": -12.7,
       "rank": 5
     },
     {
       "code": "CA",
       "name": "California",
-      "price": 5.1448,
-      "vsNational": 1.8123,
-      "vsNationalPct": 54.4,
+      "price": 5.1449,
+      "vsNational": 1.8044,
+      "vsNationalPct": 54,
       "rank": 49
     },
     {
       "code": "CO",
       "name": "Colorado",
-      "price": 3.099,
-      "vsNational": -0.2335,
-      "vsNationalPct": -7,
-      "rank": 19
+      "price": 3.1391,
+      "vsNational": -0.2014,
+      "vsNationalPct": -6,
+      "rank": 20
     },
     {
       "code": "CT",
       "name": "Connecticut",
-      "price": 3.4902,
-      "vsNational": 0.1577,
-      "vsNationalPct": 4.7,
-      "rank": 39
+      "price": 3.4832,
+      "vsNational": 0.1427,
+      "vsNationalPct": 4.3,
+      "rank": 38
     },
     {
       "code": "DE",
       "name": "Delaware",
-      "price": 3.2028,
-      "vsNational": -0.1297,
-      "vsNationalPct": -3.9,
-      "rank": 25
+      "price": 3.1651,
+      "vsNational": -0.1754,
+      "vsNationalPct": -5.3,
+      "rank": 22
     },
     {
       "code": "FL",
       "name": "Florida",
-      "price": 3.2507,
-      "vsNational": -0.0818,
-      "vsNationalPct": -2.5,
-      "rank": 27
+      "price": 3.2798,
+      "vsNational": -0.0607,
+      "vsNationalPct": -1.8,
+      "rank": 30
     },
     {
       "code": "GA",
       "name": "Georgia",
-      "price": 2.8514,
-      "vsNational": -0.4811,
-      "vsNationalPct": -14.4,
-      "rank": 4
+      "price": 2.8509,
+      "vsNational": -0.4896,
+      "vsNationalPct": -14.7,
+      "rank": 2
     },
     {
       "code": "HI",
       "name": "Hawaii",
-      "price": 5.5083,
-      "vsNational": 2.1758,
-      "vsNationalPct": 65.3,
+      "price": 5.4885,
+      "vsNational": 2.148,
+      "vsNationalPct": 64.3,
       "rank": 50
     },
     {
       "code": "ID",
       "name": "Idaho",
-      "price": 3.168,
-      "vsNational": -0.1645,
-      "vsNationalPct": -4.9,
-      "rank": 23
+      "price": 3.1814,
+      "vsNational": -0.1591,
+      "vsNationalPct": -4.8,
+      "rank": 24
     },
     {
       "code": "IL",
       "name": "Illinois",
-      "price": 3.5525,
-      "vsNational": 0.22,
-      "vsNationalPct": 6.6,
+      "price": 3.5387,
+      "vsNational": 0.1982,
+      "vsNationalPct": 5.9,
       "rank": 41
     },
     {
       "code": "IN",
       "name": "Indiana",
-      "price": 3.4295,
-      "vsNational": 0.097,
-      "vsNationalPct": 2.9,
+      "price": 3.4035,
+      "vsNational": 0.063,
+      "vsNationalPct": 1.9,
       "rank": 37
     },
     {
       "code": "IA",
       "name": "Iowa",
-      "price": 2.8456,
-      "vsNational": -0.4869,
-      "vsNationalPct": -14.6,
-      "rank": 3
+      "price": 2.8388,
+      "vsNational": -0.5017,
+      "vsNationalPct": -15,
+      "rank": 1
     },
     {
       "code": "KS",
       "name": "Kansas",
-      "price": 2.9676,
-      "vsNational": -0.3649,
-      "vsNationalPct": -11,
+      "price": 2.9591,
+      "vsNational": -0.3814,
+      "vsNationalPct": -11.4,
       "rank": 8
     },
     {
       "code": "KY",
       "name": "Kentucky",
-      "price": 2.9708,
-      "vsNational": -0.3617,
-      "vsNationalPct": -10.9,
-      "rank": 9
+      "price": 3.0177,
+      "vsNational": -0.3228,
+      "vsNationalPct": -9.7,
+      "rank": 12
     },
     {
       "code": "LA",
       "name": "Louisiana",
-      "price": 2.9819,
-      "vsNational": -0.3506,
-      "vsNationalPct": -10.5,
+      "price": 3.0118,
+      "vsNational": -0.3287,
+      "vsNationalPct": -9.8,
       "rank": 11
     },
     {
       "code": "ME",
       "name": "Maine",
-      "price": 3.3591,
-      "vsNational": 0.0266,
-      "vsNationalPct": 0.8,
+      "price": 3.3592,
+      "vsNational": 0.0187,
+      "vsNationalPct": 0.6,
       "rank": 34
     },
     {
       "code": "MD",
       "name": "Maryland",
-      "price": 3.2631,
-      "vsNational": -0.0694,
-      "vsNationalPct": -2.1,
-      "rank": 28
+      "price": 3.2363,
+      "vsNational": -0.1042,
+      "vsNationalPct": -3.1,
+      "rank": 25
     },
     {
       "code": "MA",
       "name": "Massachusetts",
-      "price": 3.3934,
-      "vsNational": 0.0609,
-      "vsNationalPct": 1.8,
+      "price": 3.3874,
+      "vsNational": 0.0469,
+      "vsNationalPct": 1.4,
       "rank": 35
     },
     {
       "code": "MI",
       "name": "Michigan",
-      "price": 3.4626,
-      "vsNational": 0.1301,
-      "vsNationalPct": 3.9,
-      "rank": 38
+      "price": 3.5321,
+      "vsNational": 0.1916,
+      "vsNationalPct": 5.7,
+      "rank": 40
     },
     {
       "code": "MN",
       "name": "Minnesota",
-      "price": 3.0358,
-      "vsNational": -0.2967,
-      "vsNationalPct": -8.9,
-      "rank": 15
+      "price": 3.0778,
+      "vsNational": -0.2627,
+      "vsNationalPct": -7.9,
+      "rank": 17
     },
     {
       "code": "MS",
       "name": "Mississippi",
-      "price": 3.0584,
-      "vsNational": -0.2741,
-      "vsNationalPct": -8.2,
-      "rank": 17
+      "price": 3.0697,
+      "vsNational": -0.2708,
+      "vsNationalPct": -8.1,
+      "rank": 16
     },
     {
       "code": "MO",
       "name": "Missouri",
-      "price": 2.9375,
-      "vsNational": -0.395,
-      "vsNationalPct": -11.9,
+      "price": 2.9407,
+      "vsNational": -0.3998,
+      "vsNationalPct": -12,
       "rank": 6
     },
     {
       "code": "MT",
       "name": "Montana",
-      "price": 3.2779,
-      "vsNational": -0.0546,
-      "vsNationalPct": -1.6,
-      "rank": 30
+      "price": 3.2814,
+      "vsNational": -0.0591,
+      "vsNationalPct": -1.8,
+      "rank": 31
     },
     {
       "code": "NE",
       "name": "Nebraska",
-      "price": 3.104,
-      "vsNational": -0.2285,
-      "vsNationalPct": -6.9,
-      "rank": 20
+      "price": 3.0903,
+      "vsNational": -0.2502,
+      "vsNationalPct": -7.5,
+      "rank": 19
     },
     {
       "code": "NV",
       "name": "Nevada",
-      "price": 4.2419,
-      "vsNational": 0.9094,
-      "vsNationalPct": 27.3,
+      "price": 4.2346,
+      "vsNational": 0.8941,
+      "vsNationalPct": 26.8,
       "rank": 48
     },
     {
       "code": "NH",
       "name": "New Hampshire",
-      "price": 3.3476,
-      "vsNational": 0.0151,
-      "vsNationalPct": 0.5,
+      "price": 3.3397,
+      "vsNational": -0.0008,
+      "vsNationalPct": 0,
       "rank": 33
     },
     {
       "code": "NJ",
       "name": "New Jersey",
-      "price": 3.4067,
-      "vsNational": 0.0742,
-      "vsNationalPct": 2.2,
+      "price": 3.3998,
+      "vsNational": 0.0593,
+      "vsNationalPct": 1.8,
       "rank": 36
     },
     {
       "code": "NM",
       "name": "New Mexico",
-      "price": 3.1867,
-      "vsNational": -0.1458,
-      "vsNationalPct": -4.4,
-      "rank": 24
+      "price": 3.2703,
+      "vsNational": -0.0702,
+      "vsNationalPct": -2.1,
+      "rank": 28
     },
     {
       "code": "NY",
       "name": "New York",
-      "price": 3.6084,
-      "vsNational": 0.2759,
-      "vsNationalPct": 8.3,
+      "price": 3.5977,
+      "vsNational": 0.2572,
+      "vsNationalPct": 7.7,
       "rank": 43
     },
     {
       "code": "NC",
       "name": "North Carolina",
-      "price": 3.1546,
-      "vsNational": -0.1779,
-      "vsNationalPct": -5.3,
-      "rank": 22
+      "price": 3.1765,
+      "vsNational": -0.164,
+      "vsNationalPct": -4.9,
+      "rank": 23
     },
     {
       "code": "ND",
       "name": "North Dakota",
-      "price": 3.0374,
-      "vsNational": -0.2951,
-      "vsNationalPct": -8.9,
-      "rank": 16
+      "price": 3.0481,
+      "vsNational": -0.2924,
+      "vsNationalPct": -8.8,
+      "rank": 14
     },
     {
       "code": "OH",
       "name": "Ohio",
-      "price": 2.7885,
-      "vsNational": -0.544,
-      "vsNationalPct": -16.3,
-      "rank": 1
+      "price": 2.8877,
+      "vsNational": -0.4528,
+      "vsNationalPct": -13.6,
+      "rank": 4
     },
     {
       "code": "OK",
       "name": "Oklahoma",
-      "price": 2.8103,
-      "vsNational": -0.5222,
-      "vsNationalPct": -15.7,
-      "rank": 2
+      "price": 2.8705,
+      "vsNational": -0.47,
+      "vsNationalPct": -14.1,
+      "rank": 3
     },
     {
       "code": "OR",
       "name": "Oregon",
-      "price": 3.7505,
-      "vsNational": 0.418,
-      "vsNationalPct": 12.5,
+      "price": 3.7462,
+      "vsNational": 0.4057,
+      "vsNationalPct": 12.1,
       "rank": 45
     },
     {
       "code": "PA",
       "name": "Pennsylvania",
-      "price": 3.6299,
-      "vsNational": 0.2974,
-      "vsNationalPct": 8.9,
+      "price": 3.6192,
+      "vsNational": 0.2787,
+      "vsNationalPct": 8.3,
       "rank": 44
     },
     {
       "code": "RI",
       "name": "Rhode Island",
-      "price": 3.335,
-      "vsNational": 0.0025,
-      "vsNationalPct": 0.1,
+      "price": 3.3255,
+      "vsNational": -0.015,
+      "vsNationalPct": -0.5,
       "rank": 32
     },
     {
       "code": "SC",
       "name": "South Carolina",
-      "price": 3.0704,
-      "vsNational": -0.2621,
-      "vsNationalPct": -7.9,
+      "price": 3.0853,
+      "vsNational": -0.2552,
+      "vsNationalPct": -7.6,
       "rank": 18
     },
     {
       "code": "SD",
       "name": "South Dakota",
-      "price": 3.016,
-      "vsNational": -0.3165,
-      "vsNationalPct": -9.5,
-      "rank": 13
+      "price": 3.0517,
+      "vsNational": -0.2888,
+      "vsNationalPct": -8.6,
+      "rank": 15
     },
     {
       "code": "TN",
       "name": "Tennessee",
-      "price": 2.998,
-      "vsNational": -0.3345,
-      "vsNationalPct": -10,
-      "rank": 12
+      "price": 2.9846,
+      "vsNational": -0.3559,
+      "vsNationalPct": -10.7,
+      "rank": 10
     },
     {
       "code": "TX",
       "name": "Texas",
-      "price": 2.9443,
-      "vsNational": -0.3882,
-      "vsNationalPct": -11.7,
+      "price": 2.9567,
+      "vsNational": -0.3838,
+      "vsNationalPct": -11.5,
       "rank": 7
     },
     {
       "code": "UT",
       "name": "Utah",
-      "price": 3.1417,
-      "vsNational": -0.1908,
-      "vsNationalPct": -5.7,
+      "price": 3.1634,
+      "vsNational": -0.1771,
+      "vsNationalPct": -5.3,
       "rank": 21
     },
     {
       "code": "VT",
       "name": "Vermont",
-      "price": 3.5689,
-      "vsNational": 0.2364,
-      "vsNationalPct": 7.1,
+      "price": 3.5608,
+      "vsNational": 0.2203,
+      "vsNationalPct": 6.6,
       "rank": 42
     },
     {
       "code": "VA",
       "name": "Virginia",
-      "price": 3.287,
-      "vsNational": -0.0455,
-      "vsNationalPct": -1.4,
-      "rank": 31
+      "price": 3.2776,
+      "vsNational": -0.0629,
+      "vsNationalPct": -1.9,
+      "rank": 29
     },
     {
       "code": "WA",
       "name": "Washington",
-      "price": 4.1158,
-      "vsNational": 0.7833,
-      "vsNationalPct": 23.5,
+      "price": 4.109,
+      "vsNational": 0.7685,
+      "vsNationalPct": 23,
       "rank": 47
     },
     {
       "code": "WV",
       "name": "West Virginia",
-      "price": 3.2755,
-      "vsNational": -0.057,
-      "vsNationalPct": -1.7,
-      "rank": 29
+      "price": 3.2606,
+      "vsNational": -0.0799,
+      "vsNationalPct": -2.4,
+      "rank": 26
     },
     {
       "code": "WI",
       "name": "Wisconsin",
-      "price": 2.9751,
-      "vsNational": -0.3574,
-      "vsNationalPct": -10.7,
-      "rank": 10
+      "price": 2.9725,
+      "vsNational": -0.368,
+      "vsNationalPct": -11,
+      "rank": 9
     },
     {
       "code": "WY",
       "name": "Wyoming",
-      "price": 3.2437,
-      "vsNational": -0.0888,
-      "vsNationalPct": -2.7,
-      "rank": 26
+      "price": 3.2675,
+      "vsNational": -0.073,
+      "vsNationalPct": -2.2,
+      "rank": 27
     }
   ]
 }
